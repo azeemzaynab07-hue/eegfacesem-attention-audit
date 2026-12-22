@@ -1,0 +1,10 @@
+{
+ "n": 30,
+ "full_mean": 0.39348661120873074,
+ "full_n_below_0.5": 30,
+ "full_p_below": 1.0041432770914793e-13,
+ "early_mean": 0.4989004163350895,
+ "early_n_above_0.5": 12,
+ "early_p_above": 0.5830139136437399,
+ "lag_at_100ms_cap": 14
+}

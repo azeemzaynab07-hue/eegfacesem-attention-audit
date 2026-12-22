@@ -1,0 +1,63 @@
+{
+ "n": 30,
+ "full": {
+  "female_vs_male": {
+   "face_mean": 0.5849543668260289,
+   "shuffled_mean": 0.49242684421060345,
+   "attention_mean": 0.6986978060455247,
+   "face_n_above_0.5": 29,
+   "face_p_above": 1.4976772026770852e-10
+  },
+  "blond_vs_darkhaired": {
+   "face_mean": 0.5499438726966388,
+   "shuffled_mean": 0.5106870844490629,
+   "attention_mean": 0.7232121760912756,
+   "face_n_above_0.5": 28,
+   "face_p_above": 4.665583417442544e-08
+  },
+  "smiles_vs_nosmile": {
+   "face_mean": 0.5653997879316354,
+   "shuffled_mean": 0.5054431489751249,
+   "attention_mean": 0.6637066532800231,
+   "face_n_above_0.5": 26,
+   "face_p_above": 8.932293332782473e-08
+  },
+  "old_vs_young": {
+   "face_mean": 0.5452066845520155,
+   "shuffled_mean": 0.49983212786020953,
+   "attention_mean": 0.5935685395145412,
+   "face_n_above_0.5": 29,
+   "face_p_above": 1.5194980423626596e-06
+  }
+ },
+ "early": {
+  "female_vs_male": {
+   "face_mean": 0.5490302765418865,
+   "shuffled_mean": 0.5057014364901369,
+   "attention_mean": 0.5473909720427694,
+   "face_n_above_0.5": 27,
+   "face_p_above": 1.3342574762577178e-06
+  },
+  "blond_vs_darkhaired": {
+   "face_mean": 0.5294212313893323,
+   "shuffled_mean": 0.49208886653523704,
+   "attention_mean": 0.5746007559566436,
+   "face_n_above_0.5": 24,
+   "face_p_above": 0.0003092659927340098
+  },
+  "smiles_vs_nosmile": {
+   "face_mean": 0.535869501629051,
+   "shuffled_mean": 0.5046055020119357,
+   "attention_mean": 0.5309413152571053,
+   "face_n_above_0.5": 23,
+   "face_p_above": 0.00015724921259644388
+  },
+  "old_vs_young": {
+   "face_mean": 0.5250798736476141,
+   "shuffled_mean": 0.5078635146412346,
+   "attention_mean": 0.5086337297253792,
+   "face_n_above_0.5": 19,
+   "face_p_above": 0.001725732597942489
+  }
+ }
+}

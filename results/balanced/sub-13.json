@@ -1,0 +1,48 @@
+{
+ "sub": "13",
+ "lag_ms": 100.0,
+ "full": {
+  "female_vs_male": {
+   "face": 0.660944084695241,
+   "shuffled": 0.4896799088635352,
+   "attention": 0.7452400021118223
+  },
+  "blond_vs_darkhaired": {
+   "face": 0.5945905004806818,
+   "shuffled": 0.45655893339361436,
+   "attention": 0.7708224529233542
+  },
+  "smiles_vs_nosmile": {
+   "face": 0.5881728248315188,
+   "shuffled": 0.46934019089461554,
+   "attention": 0.6078146944562275
+  },
+  "old_vs_young": {
+   "face": 0.5842023918340078,
+   "shuffled": 0.5491708233169925,
+   "attention": 0.538674255360041
+  }
+ },
+ "early": {
+  "female_vs_male": {
+   "face": 0.590273923322027,
+   "shuffled": 0.4756330408229691,
+   "attention": 0.5751834591927866
+  },
+  "blond_vs_darkhaired": {
+   "face": 0.5379813681517828,
+   "shuffled": 0.514445226921524,
+   "attention": 0.652406849763792
+  },
+  "smiles_vs_nosmile": {
+   "face": 0.5639493317351308,
+   "shuffled": 0.45614564994676376,
+   "attention": 0.5937055276946362
+  },
+  "old_vs_young": {
+   "face": 0.577493337953436,
+   "shuffled": 0.5108419022866625,
+   "attention": 0.5015359952117305
+  }
+ }
+}
